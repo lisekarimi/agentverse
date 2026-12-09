@@ -38,7 +38,7 @@ uv sync
 |---------|-------------|-------------|---------------|-------|
 | 🏥 **MedTech AI Opportunity Finder** | Generate healthcare/pharma AI business opportunities | Beginner | NA | - |
 | 💊 **MedGuard Debate** | Multi-agent debate system for drug interaction analysis | Intermediate | NA | [Related Project](https://drugx.lisekarimi.com) |
-| 🌐 **PageBotAI** | Web crawling chatbot that answers questions | Advanced | NA | [Demo](https://pagebotai.lisekarimi.com) |
+| 🌐 **PageBotAI** | Web crawling chatbot that answers questions | Advanced | NA | - |
 | ☀️ **WeatherMate** | AI agent for weather and event recommendations | Intermediate | NA | [Demo](https://aiobot.lisekarimi.com) |
 | 📢 **MedReach** | Multi-Agentic AI System for Personalized HCP Outreach | Intermediate | OpenAI SDK | - |
 | 💼 **AskMyCV** | AI agent for answering career questions using resume data | Beginner | OpenAI SDK | [Demo](https://lisekarimi.com) |
